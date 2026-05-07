@@ -1,0 +1,96 @@
+Specialty
+Addiction Medicine
+Adolescent Medicine
+Anatomical Pathology
+Anesthesiology
+Bacteriology
+Cardiac Surgery
+Cardiology
+Cardiothoracic Surgery
+Cardiovascular and Thoracic Surgery
+Child and Adolescent Psychiatry
+Clinical Immunology
+Clinical Immunology and Allergy
+Clinical Pharmacology
+Clinical Pharmacology and Toxicology
+Clinician Investigator Program
+Colorectal Surgery
+Community Medicine
+Critical Care Medicine
+Dermatology
+Developmental Pediatrics
+Diagnostic and Clinical Pathology
+Diagnostic and Molecular Pathology
+Diagnostic and Therapeutic Radiology
+Diagnostic Radiology
+Emergency Medicine
+Endocrinology and Metabolism
+Family Doctor
+Family Medicine
+Family Medicine (Emergency Medicine)
+FCFP - Family Medicine
+Forensic Pathology
+Forensic Psychiatry
+Gastroenterology
+General Internal Medicine
+General Pathology
+General Surgery
+General Surgical Oncology
+Geriatric Medicine
+Geriatric Psychiatry
+Gynecologic Oncology
+Gynecologic Reproductive Endocrinology/Infertility
+Hematological Pathology
+Hematology
+Infectious Diseases
+Internal Medicine
+Interventional Radiology
+Laboratory Medicine
+Maternal Fetal Medicine
+Medical Biochemistry
+Medical Genetics and Genomics
+Medical Microbiology
+Medical Oncology
+Neonatal-Perinatal Medicine
+Nephrology
+Neurology
+Neuropathology
+Neuroradiology
+Neurosurgery
+Nuclear Medicine
+Obstetrics and Gynecology
+Occupational Medicine
+Ophthalmology
+Orthopedic Surgery
+Otolaryngology - Head and Neck Surgery
+Pain Medicine
+Palliative Medicine
+Pediatric Cardiology
+Pediatric Critical Care Medicine
+Pediatric Emergency Medicine
+Pediatric Endocrinology and Metabolism
+Pediatric Gastroenterology
+Pediatric General Surgery
+Pediatric Hematology/Oncology
+Pediatric Infectious Diseases
+Pediatric Nephrology
+Pediatric Neurology
+Pediatric Radiology
+Pediatric Respirology
+Pediatric Rheumatology
+Pediatric Surgery
+Pediatrics
+Physical Medicine and Rehabilitation
+Plastic Surgery
+Prehospital and Transport Medicine
+Psychiatry
+Public Health
+Public Health and Preventive Medicine
+Radiation Oncology
+Respirology
+Rheumatology
+Sport and Exercise Medicine
+Surgical Foundations
+Thoracic Surgery
+Urology
+Vascular Surgery

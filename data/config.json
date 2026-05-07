@@ -1,0 +1,47 @@
+{
+    "stealth": {
+        "enable_jitters": false,
+        "jitter_range_ms": [100, 1000],
+        "avg_ms_per_action": 600000,
+        "browsers": ["chrome", "firefox", "edge"],
+        "os": ["windows", "macOS", "linux"]
+    },
+    "settings": {
+        "country": "lu",
+        "use_proxy": true,
+        "client_timeout": 90,
+        "max_threads": 200,
+        "iterations": 2500,
+        "track_costs": true,
+        "verbose_costs": false
+    },
+    "stream": {
+        "delete_all_devices_before_stream": true,
+        "delete_device_after_stream": true,
+        "reuse_cookie_after_use": true,
+        "shuffle_cookies": true,
+        "shuffle_tracks": true,
+        "verify_cookies_before_start": false
+    },
+    "captcha": {
+        "api_key": "CAP-E3D40EB8F500AE6B10457C40CA923EBDA56BB8A73C78E0B223E010E651D20659",
+        "provider": "capsolver",
+        "use_proxy": true,
+        "cost_per_v3e_captcha": 0.003,
+        "cost_per_v2e_captcha": 0.001
+    },
+    "proxy": {
+        "route_local_host_port": "",
+        "shuffle_proxies": true,
+        "delete_proxy_after_use": false,
+        "run_proxy_checker_before_start": false,
+        "proxy_cost_per_gb": 2.5,
+        "file": "proxies.txt",
+        "workers": 100,
+        "timeout_ms": 5000,
+        "max_latency_ms": 2000,
+        "top_n": 0.2,
+        "good_prefixes": ["gue1", "gew4"],
+        "export_all_alive": false
+    }
+}

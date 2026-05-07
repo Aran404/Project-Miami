@@ -1,0 +1,574 @@
+Acton
+Adjala-Tosorontio
+Agincourt
+Ailsa Craig
+Ajax
+Akwesasne
+Alban
+Alexandria
+Alliston
+Almonte
+Alton
+Alvinston
+Amherstburg
+Amherstview
+Ancaster
+Angus
+Apsley
+Arkona
+Arnprior
+Arthur
+Arva
+Ashton
+Astorville
+Astra
+Athens
+Atikokan
+Aurora
+Avonmore
+Aweres Township
+Aylmer
+Ayr
+Azilda
+Bala
+Balderson
+Bancroft
+BARRIE
+Barriefield
+Barry's Bay
+Batchewana First Nation
+Bath
+Bayfield
+Beachburg
+Beamsville
+Beaverton
+Bedford
+Beeton
+Belle River
+Belleriver
+Belleville
+Bells Corners
+Big Trout Lake
+Binbrook
+Blenheim
+Blind River
+Bluewater
+Blyth
+Bobcaygeon
+Bolton
+Bonfield
+Borden
+Bothwell
+Bourget
+Bowmanville
+Bracebridge
+Bradford
+Bradford West Gwillimbury
+Bramalea
+Brampton
+Brant
+Brantford
+Brechin
+Breslau
+Bridgenorth
+Brighton
+Brights Grove
+Brockville
+Brooklin
+Bruce Mines
+Brussels
+Buckhorn
+Burford
+Burks Falls
+Burk's Falls
+Burlington
+Calabogie
+Caledon
+Caledon East
+Caledon Village
+Caledonia
+Callander
+Cambridge
+Campbellcroft
+Campbellford
+Campbellville
+Cannington
+Carleton Place
+Carlisle
+Carp
+Casselman
+Cayuga
+Centre Wellington
+Chalk River
+Chapleau
+Chatham
+Chelmsford
+Chesley
+Clarence-Rockland
+Clarington
+Clarksburg
+Clifford
+Clinton
+Cobalt
+Cobden
+Coboconk
+Cobourg
+Cochrane
+Colborne
+Coldwater
+Collingwood
+Concord
+Conestogo
+Cookstown
+Copper Cliff
+Corbeil
+Cornwall
+Corunna
+Courtice
+Creemore
+Crysler
+Cumberland
+Curve Lake
+Deep River
+Delaware
+Delhi
+Denbigh
+Deseronto
+Don Mills
+Dorchester
+Douro
+Douro-Dummer
+Downsview
+Drayton
+Dresden
+Dryden
+Dundas
+Dunnville
+Dunrobin
+Duntroon
+Durham
+Dutton
+Dwight
+Eabamet Lake
+Ear Falls
+Earlton
+East Gwillimbury
+East York
+Eganville
+Egbert
+Eldee
+Elizabethtown
+Elliot Lake
+Elmira
+Elmvale
+Elora
+Embrun
+Emeryville
+Emo
+Emsdale
+Englehart
+Erin
+Espanola
+Essex
+Etobicoke
+Exeter
+Fenelon Falls
+Fenwick
+Fergus
+Fisherville
+Flesherton
+Fonthill
+Forest
+Fort Albany
+Fort Erie
+Fort Frances
+Fort William
+Fort William First Nation
+Gads Hill
+Gananoque
+Garden Village
+Garson
+Georgetown
+Georgina
+Geraldton
+Glencoe
+Gloucester
+Goderich
+Gogama
+Gore Bay
+Grafton
+Grand Bend
+Grand Valley
+Gravenhurst
+Greater Napanee
+Greater Sudbury
+Greely
+Grey County
+Grimsby
+Guelph
+Hagersville
+Haileybury
+Haldimand
+Haliburton
+Halton Hills
+Hamilton
+Hanmer
+Hannon
+Hanover
+Harriston
+Harrow
+Harrowsmith
+Hastings
+Hawkesbury
+Hawkestone
+Hearst
+Heidelberg
+Hensall
+Holland Landing
+Hornell Heights
+Hornepayne
+Hudson
+Huntsville
+Huron East
+Ignace
+Ilderton
+Ingersoll
+Ingleside
+Innisfil
+Inverary
+Iroquois Falls
+Jacksons Point
+Jarvis
+Kakabeka Falls
+Kanata
+Kapuskasing
+Kawartha Lakes
+Keewatin
+Kemptville
+Kenora
+Keswick
+Kettle and Stony Point Fn
+Killaloe
+Killarney
+Kimberley
+Kincardine
+King City
+Kingston
+Kingsville
+Kinmount
+Kirkland Lake
+Kitchener
+Kleinburg
+Komoka
+Lakefield
+Lakeshore
+Lambeth
+Lanark
+Lancaster
+Lansdowne
+Larder Lake
+LaSalle
+Latchford
+Leamington
+Levack
+Limehouse
+Limoges
+Lincoln
+Lindsay
+Lion's Head
+Listowel
+Little Current
+Lively
+London
+Long Sault
+Longlac
+L'Orignal
+Loyalist
+Lucan
+Lucknow
+Lynden
+Madoc
+Magnetawan
+Maidstone
+Maitland
+Mallorytown
+Malton
+Manitouwadge
+Manitowaning
+Manotick
+Maple
+Marathon
+Markdale
+Markham
+Marmora
+Martintown
+Massey
+Matachewan
+Matheson
+Mattawa
+Mattice
+M'Chigeeng
+Meaford
+Melbourne
+Merrickville
+Metcalfe
+Midhurst
+Midland
+Mildmay
+Millbrook
+Milton
+Milverton
+Mindemoya
+Minden
+Mississauga
+Mississippi Mills
+Mitchell
+Mono
+Monteith
+Moonstone
+Moose Creek
+Moose Factory
+Morrisburg
+Morriston
+Mount Albert
+Mount Brydges
+Mount Forest
+Mount Hope
+Murillo
+Napanee
+Nepean
+New Hamburg
+New Liskeard
+New Tecumseth
+Newboro
+Newburgh
+Newbury
+Newcastle
+Newmarket
+Neyaashiinigmiing
+Niagara Falls
+Niagara-on-the-Lake
+Nipigon
+Nobleton
+Noëlville
+North Augusta
+North Bay
+North York
+Northbrook
+Norwich
+Norwood
+Nottawa
+Oak Ridges
+Oakville
+Odessa
+Ohsweken
+Omemee
+Ontario
+Orangeville
+Orillia
+Orléans
+Osgoode
+Oshawa
+Ottawa
+Owen Sound
+Palmer Rapids
+Palmerston
+Paris
+Parkhill
+Parry Sound
+Pefferlaw
+Pelham
+Pembroke
+Penetanguishene
+Perth
+Petawawa
+Peterborough
+Petrolia
+Pickering
+Pickle Lake
+Picton
+Pikangikum
+Pikwàkanagàn
+Plantagenet
+Plympton-Wyoming
+Point Edward
+Port Carling
+Port Colborne
+Port Credit
+Port Dover
+Port Elgin
+Port Hope
+Port McNicoll
+Port Perry
+Port Rowan
+Port Stanley
+Port Sydney
+Portland
+Powassan
+Prescott
+Prince Edward
+Puslinch
+Quinte West
+Rainy River
+Rama
+Red Lake
+Regional Municipality of Halton
+Regional Municipality of Peel
+Renfrew
+Rexdale
+Richards Landing
+Richmond
+Richmond Hill
+Ridgetown
+Ridgeway
+Ripley
+Rockland
+Rockwood
+Rosseau
+Russell
+Saint Isidore
+Saint Marys
+Sandy Lake
+Sarnia
+Sauble Beach
+Sault Ste. Marie
+Scarborough
+Schomberg
+Schreiber
+Schumacher
+Seaforth
+Seeleys Bay
+Seguin
+Severn
+Sharbot Lake
+Sharon
+Shedden
+Shelburne
+Simcoe
+Simcoe County
+Sioux Lookout
+Sioux Narrows
+Sioux Narrows Nestor Falls
+Smiths Falls
+Smithville
+Smooth Rock Falls
+South River
+Southampton
+Southwold
+Spanish
+Springwater
+St Catharines
+St George
+St Isidore
+St Thomas
+St. Catharines
+St. Jacobs
+St. Marys
+St. Thomas
+St.-Charles
+Stayner
+St-Eugène
+Stevensville
+Stirling
+Stittsville
+Stoney Creek
+Stormont, Dundas and Glengarry United Counties
+Stouffville
+Stratford
+Strathroy
+Streetsville
+Sturgeon Falls
+Sudbury
+Summerstown
+Sunderland
+Sundridge
+Sutton
+Sutton West
+Sydenham
+Tamworth
+Tavistock
+Tay
+Tecumseh
+Teeswater
+Temagami
+Temiskaming Shores
+Terrace Bay
+Thamesford
+Thedford
+Thessalon
+Thornbury
+Thorndale
+Thornhill
+Thornton
+Thorold
+Thunder Bay
+Tichborne
+Tilbury
+Tillsonburg
+Timmins
+Tiny
+Tiverton
+Tobermory
+Toronto
+Tottenham
+Townsend
+Trent Hills
+Trent Lakes
+Trenton
+Tweed
+Unionville
+Utterson
+Uxbridge
+Val Caron
+Vanier
+Vankleek Hill
+Vaughan
+Vermilion Bay
+Verner
+Verona
+Victoria Harbour
+Virgil
+Virginiatown
+Walkerton
+Wallaceburg
+Wardsville
+Warkworth
+Warren
+Wasaga Beach
+Waterdown
+Waterdown RPO
+Waterford
+Waterloo
+Watford
+Wawa
+Welland
+Wellesley
+Wellington
+West Grey
+West Hill
+West Lincoln
+West Lorne
+Weston
+Westport
+Wheatley
+Whitby
+Whitchurch-Stouffville
+Whitedog
+Whitefish
+Whitefish River
+Whitewater Region
+Whitney
+Wiarton
+Wikwemikong
+Willowdale
+Winchester
+Windsor
+Wingham
+Wolfe Island
+Woodbridge
+Woodlawn
+Woodslee
+Woodstock
+Yarker
+York
+Zurich
